@@ -1,5 +1,11 @@
 # QC-04 · Resource estimation
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+Compare [link budgets](https://github.com/alvarovillalbaa/satellite-quantum-links) and [authentication overhead](https://github.com/alvarovillalbaa/post-quantum-authentication) using matched [schedules](https://github.com/alvarovillalbaa/quantum-network-optimization).
+
+Run `python3.12 -B -m unittest discover -s tests/unit` from this repository for its unit tests.
+
 Does the preferred investment change with timing constraints?
 Use the same weather, contact geometry, policies and demand for every comparison.
 Increasing the random-bit buffer from 8 to 16 decimal GB uses the corresponding
